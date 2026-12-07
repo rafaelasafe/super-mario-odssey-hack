@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172c">
+  <meta name="description" content="Explore Brasa e o Vale Suspenso, um jogo original de plataforma 3D grátis para navegador, com câmera livre, saltos, nado e desafios.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brasa e o Vale Suspenso — jogo 3D grátis">
+  <meta property="og:description" content="Explore um vale 3D, domine movimentos de plataforma e reúna as faíscas neste jogo grátis para navegador.">
+  <meta property="og:locale" content="pt_BR">
+  <title>Brasa e o Vale Suspenso — 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Brasa e o Vale Suspenso">
+        <span class="brand-mark">✦</span>
+        <span>BRASA <small>E O VALE SUSPENSO</small></span>
+      </a>
+      <div class="objective"><span class="status-dot"></span> 3 FAÍSCAS · CUIDADO COM OS SENTINELAS</div>
+    </header>
+
+    <section class="stage" aria-label="Jogo 3D">
+      <canvas id="game" tabindex="0" aria-label="Jogo de plataforma 3D com câmera livre. Arraste o mouse para girar a câmera."></canvas>
+      <div class="hud">
+        <div class="spark-counter"><span>✦</span><strong id="spark-count">0</strong><span class="counter-label">/ 3 FAÍSCAS</span></div>
+        <div class="form-tag" id="move-tag">VIAJANTE</div>
+      </div>
+      <div class="toast" id="toast" role="status">Arraste o mouse para girar a câmera. Pegue as faíscas!</div>
+      <div class="win-screen" id="win-screen" hidden>
+        <div class="win-card">
+          <div class="win-icon">✦</div>
+          <p class="eyebrow">VALE RESTAURADO</p>
+          <h1>Que jornada bonita!</h1>
+          <p>Você reuniu as faíscas e despertou o portal.</p>
+          <button id="restart">Jogar novamente</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> mover</span>
+      <span><kbd>ESPAÇO</kbd> salto triplo</span>
+      <span><kbd>C</kbd> + <kbd>ESPAÇO</kbd> salto longo / mortal parado</span>
+      <span><kbd>Z</kbd> + <kbd>ESPAÇO</kbd> mortal para trás</span>
+      <span><kbd>X</kbd> + <kbd>ESPAÇO</kbd> salto lateral</span>
+      <span><kbd>ESPAÇO</kbd> junto à parede: salto na parede</span>
+      <span>Na parede: deslize controlado automaticamente</span>
+      <span>Na água: <kbd>ESPAÇO</kbd> braçada · <kbd>E</kbd> impulso · <kbd>Q</kbd> mergulhar</span>
+      <span>Na borda: <kbd>ESPAÇO</kbd> subir · <kbd>S</kbd> soltar</span>
+      <span><kbd>SHIFT</kbd> correr</span>
+      <span><kbd>C</kbd> agachar · <kbd>SHIFT</kbd> + <kbd>C</kbd> rolar</span>
+      <span><kbd>R</kbd> + <kbd>ESPAÇO</kbd> salto giratório</span>
+      <span><kbd>E</kbd> mergulho</span>
+      <span><kbd>Q</kbd> impacto no chão · rebote automático</span>
+      <span><kbd>F</kbd> lançar · aperte F novamente para chamar de volta</span>
+      <span><kbd>G</kbd> + <kbd>F</kbd> cap teleguiado</span>
+      <span><kbd>R</kbd> + <kbd>F</kbd> cap giratório</span>
+      <span>Pise nos sentinelas por cima ou acerte-os com o cap</span>
+      <span class="controls-note">Arraste o mouse para orbitar · roda para zoom</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

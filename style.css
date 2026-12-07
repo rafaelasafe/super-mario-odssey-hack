@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800;900&display=swap');
+
+:root {
+  color-scheme: dark;
+  font-family: "Nunito", sans-serif;
+  background: #10172c;
+  color: #f7f3e8;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(ellipse at 50% 0%, #25375c 0%, transparent 58%), #10172c;
+}
+
+.game-shell { width: min(1120px, 100%); }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 0 2px 15px; }
+.brand { display: flex; align-items: center; gap: 11px; color: inherit; text-decoration: none; font-size: 15px; font-weight: 900; letter-spacing: .13em; }
+.brand small { display: block; margin-top: 2px; color: #8d9bb8; font: 500 9px "DM Mono", monospace; letter-spacing: .18em; }
+.brand-mark { display: grid; width: 35px; height: 35px; place-items: center; border: 1px solid #ffcf70; border-radius: 12px; color: #ffcf70; font-size: 19px; }
+.objective, .form-tag, .spark-counter, .controls { font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .06em; }
+.objective { color: #c9d2e6; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #82e0b0; box-shadow: 0 0 12px #82e0b0; }
+
+.stage { position: relative; overflow: hidden; border: 1px solid #3c4d6e; border-radius: 16px; background: #86c7df; box-shadow: 0 25px 80px #05091488; }
+canvas { display: block; width: 100%; aspect-ratio: 16 / 9; touch-action: none; outline: none; }
+.hud { position: absolute; top: 17px; left: 18px; right: 18px; display: flex; justify-content: space-between; pointer-events: none; }
+.spark-counter, .form-tag { padding: 10px 12px; border: 1px solid #ffffff3b; border-radius: 9px; background: #10172caa; backdrop-filter: blur(7px); }
+.spark-counter { display: flex; align-items: center; gap: 8px; }
+.spark-counter > span:first-child { color: #ffd46a; font-size: 15px; }
+.counter-label { color: #a9b5ca; }
+.form-tag { color: #ffd46a; }
+
+.toast { position: absolute; bottom: 17px; left: 50%; max-width: calc(100% - 32px); padding: 10px 16px; transform: translateX(-50%); border: 1px solid #ffffff36; border-radius: 9px; background: #10172cbb; color: #f6f1e6; font-size: 13px; text-align: center; transition: opacity .3s; pointer-events: none; }
+.toast.fade { opacity: 0; }
+.controls { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 11px 18px; padding: 15px 0 0; color: #b7c1d5; }
+.controls span { display: inline-flex; align-items: center; gap: 5px; }
+kbd { padding: 4px 6px; border: 1px solid #465574; border-radius: 5px; background: #1c2741; color: #f7f3e8; font: 500 10px "DM Mono", monospace; }
+.controls-note { color: #8190ac; }
+
+.win-screen { position: absolute; inset: 0; display: grid; place-items: center; background: #0e1529b8; backdrop-filter: blur(5px); }
+.win-screen[hidden] { display: none; }
+.win-card { width: min(370px, calc(100% - 32px)); padding: 30px; border: 1px solid #ffffff36; border-radius: 16px; background: #19233b; text-align: center; box-shadow: 0 18px 60px #0006; }
+.win-icon { color: #ffd46a; font-size: 35px; }
+.eyebrow { margin: 8px 0; color: #82e0b0; font: 500 10px "DM Mono", monospace; letter-spacing: .15em; }
+.win-card h1 { margin: 8px 0; font-size: 27px; }
+.win-card p:not(.eyebrow) { color: #b7c1d5; font-size: 14px; }
+button { margin-top: 12px; padding: 11px 16px; border: 0; border-radius: 8px; background: #ffd46a; color: #20243a; font: 800 13px "Nunito", sans-serif; cursor: pointer; }
+button:hover { background: #ffe29a; }
+
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  .topbar { padding-bottom: 12px; }
+  .brand { font-size: 12px; }
+  .objective { font-size: 9px; }
+  .controls { gap: 9px 12px; font-size: 10px; }
+  .controls-note { width: 100%; justify-content: center; text-align: center; }
+  .hud { top: 10px; left: 10px; right: 10px; }
+  .spark-counter, .form-tag { padding: 7px 9px; font-size: 9px; }
+}
