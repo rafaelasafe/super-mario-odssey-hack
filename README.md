@@ -1,5 +1,6 @@
 # super-mario-odssey-hack
-Esse jogo foi feito com a contribuição de uma IA
+Esse jogo está em fase de desenvolvimento;
+Contribuição também de uma IA
 
 ## Jogue online
 
