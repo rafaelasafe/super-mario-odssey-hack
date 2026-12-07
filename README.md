@@ -2,6 +2,9 @@
 Esse jogo está em fase de desenvolvimento;
 Contribuição também de uma IA
 
+## Como modificar e iniciar o jogo no VScode ?
+Extraia o arquivo ZIP abra a pasta no VScode e click com o botão esquerdo e aperte Abrir no Navegador Integrado.
+
 ## Jogue online
 
 [Abrir Brasa e o Vale Suspenso](https://rafaelasafe.github.io/super-mario-odssey-hack/)
