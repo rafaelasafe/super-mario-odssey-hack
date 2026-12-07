@@ -17,23 +17,29 @@
         <span class="brand-mark">✦</span>
         <span>BRASA <small>E O VALE SUSPENSO</small></span>
       </a>
-      <div class="objective"><span class="status-dot"></span> 3 FAÍSCAS · CUIDADO COM OS SENTINELAS</div>
+      <div class="objective" id="objective"><span class="status-dot"></span> FASE 1 · 3 FAÍSCAS</div>
     </header>
 
     <section class="stage" aria-label="Jogo 3D">
       <canvas id="game" tabindex="0" aria-label="Jogo de plataforma 3D com câmera livre. Arraste o mouse para girar a câmera."></canvas>
       <div class="hud">
-        <div class="spark-counter"><span>✦</span><strong id="spark-count">0</strong><span class="counter-label">/ 3 FAÍSCAS</span></div>
+        <div class="spark-counter"><span>✦</span><strong id="spark-count">0</strong><span class="counter-label" id="spark-total">/ 3 FAÍSCAS</span></div>
         <div class="form-tag" id="move-tag">VIAJANTE</div>
+      </div>
+      <div class="phase-select" id="phase-select" aria-label="Seleção de fases">
+        <button class="phase-button active" data-phase="0">1 · Vale Suspenso</button>
+        <button class="phase-button locked" data-phase="1">2 · Caverna Azul</button>
+        <button class="phase-button locked" data-phase="2">3 · Pico Incandescente</button>
       </div>
       <div class="toast" id="toast" role="status">Arraste o mouse para girar a câmera. Pegue as faíscas!</div>
       <div class="win-screen" id="win-screen" hidden>
         <div class="win-card">
           <div class="win-icon">✦</div>
-          <p class="eyebrow">VALE RESTAURADO</p>
-          <h1>Que jornada bonita!</h1>
-          <p>Você reuniu as faíscas e despertou o portal.</p>
-          <button id="restart">Jogar novamente</button>
+          <p class="eyebrow" id="win-eyebrow">FASE CONCLUÍDA</p>
+          <h1 id="win-title">Que jornada bonita!</h1>
+          <p id="win-message">Você reuniu as faíscas e despertou o portal.</p>
+          <button id="next-phase">Próxima fase</button>
+          <button id="restart" class="secondary-button">Recomeçar fase</button>
         </div>
       </div>
     </section>
